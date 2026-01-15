@@ -1,0 +1,43 @@
+#####################
+# ⬇ Frontend (Vite)
+#####################
+virtual-exhibition-frontend/node_modules/
+virtual-exhibition-frontend/.vite/
+virtual-exhibition-frontend/dist/
+virtual-exhibition-frontend/.cache/
+virtual-exhibition-frontend/.eslintcache
+virtual-exhibition-frontend/coverage/
+
+#####################
+# ⬇ Backend (Spring Boot)
+#####################
+virtual-exhibition-backend/**/target/
+virtual-exhibition-backend/**/out/
+virtual-exhibition-backend/**/build/
+virtual-exhibition-backend/**/.gradle/
+virtual-exhibition-backend/**/.mvn/
+virtual-exhibition-backend/**/*.jar
+virtual-exhibition-backend/**/*.war
+virtual-exhibition-backend/**/jacoco.exec
+
+#####################
+# ⬇ Local / Sensitive config
+#####################
+**/application-local.*
+**/application-*.local.*
+**/.env*
+*.local.*
+
+#####################
+# ⬇ IDE & Editor
+#####################
+.idea/
+.vscode/
+*.iml
+
+#####################
+# ⬇ OS / Misc
+#####################
+.DS_Store
+Thumbs.db
+*.log
